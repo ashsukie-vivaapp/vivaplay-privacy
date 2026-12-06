@@ -1,28 +1,80 @@
-Privacy Policy – VivaPlay
-🇵🇹 Política de Privacidade (Português)
+# VivaPlay Drums — Privacy / Privacidade / Privacidad
 
-A aplicação VivaPlay utiliza o microfone do dispositivo apenas quando o utilizador inicia explicitamente funcionalidades de gravação de áudio, como o Jam Recorder.
+VivaPlay Drums — Política de Privacidade
+Atualizada em 6 de dezembro de 2026
+Contacto: vivaplay.app@gmail.com
 
-A aplicação não recolhe, não transmite e não partilha quaisquer dados pessoais ou gravações de áudio com servidores externos ou terceiros.
+Áudio e projetos
+As gravações, samples, pistas, definições MIDI e projetos são processados e guardados no dispositivo. O microfone ou as entradas de áudio só são usados quando inicias uma gravação. A app não envia automaticamente gravações nem projetos para os nossos servidores. Podes apagar os teus ficheiros e projetos na app ou eliminar os dados da aplicação nas definições Android.
 
-Todas as gravações de áudio são armazenadas exclusivamente de forma local no dispositivo do utilizador e podem ser apagadas a qualquer momento pelo próprio utilizador.
+Internet e kits
+A biblioteca de kits consulta um catálogo público e descarrega os packs que escolhes, por HTTPS, do GitHub e dos seus serviços de alojamento. Esses fornecedores recebem os dados técnicos necessários ao pedido, como o endereço IP e a informação de rede. A app não utiliza esses pedidos para criar perfis de utilizadores. Consulta também a política de privacidade do GitHub. Não usamos publicidade, SDKs de análise ou rastreio na app.
 
-O microfone nunca é utilizado em segundo plano e só é acedido durante sessões ativas de gravação iniciadas conscientemente pelo utilizador.
+Exportação e partilha
+Ao exportares ou partilhares um projeto ou uma gravação, és tu que escolhes a pasta, aplicação ou destinatário. O serviço de destino pode tratar os dados segundo a sua própria política. O áudio/MIDI pode depender de permissões e do equipamento que ligas.
 
-A aplicação VivaPlay não utiliza serviços de análise, rastreamento ou publicidade, nem recolhe quaisquer dados para fins estatísticos ou comerciais.
+Backups Android
+A partir da versão 1.1.21, o backup automático Android e a transferência automática de dados da app estão desativados. Usa a exportação de projetos para criar cópias de segurança. Em versões anteriores, o Android pode incluir dados elegíveis nos backups ou na migração, de acordo com o dispositivo e as tuas definições. Podes gerir backups existentes na tua conta Google; esta atualização não os apaga.
 
-Se tiver alguma questão sobre esta Política de Privacidade, pode contactar o desenvolvedor através do endereço fornecido na Google Play Store.
+Testers e suporte
+Se enviares um email, entrares no grupo de testes ou deres feedback no Google Play, os dados que forneces são tratados nesses serviços e usados para gerir o teste ou responder ao pedido. Não são recolhidos silenciosamente pela app. Podes pedir a remoção dos contactos de teste por email.
 
-🇬🇧 Privacy Policy (English)
+Política pública e fornecedores
+https://github.com/ashsukie-vivaapp/vivaplay-privacy
+https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement
 
-The VivaPlay application uses the device microphone only when the user explicitly starts an audio recording feature, such as the Jam Recorder.
+---
 
-The app does not collect, store, transmit, or share any personal data or audio recordings with external servers or third parties.
+VivaPlay Drums — Privacy Policy
+Updated 6 December 2026
+Contact: vivaplay.app@gmail.com
 
-All audio recordings are stored locally on the user’s device only and can be deleted by the user at any time.
+Audio and projects
+Recordings, samples, backing tracks, MIDI settings and projects are processed and stored on your device. The microphone or audio inputs are used only when you start recording. The app does not automatically upload recordings or projects to our servers. Delete files and projects in the app, or clear app data in Android settings.
 
-The microphone is never accessed in the background and is used solely during active recording sessions initiated by the user.
+Internet and kits
+The kit library retrieves a public catalogue and downloads the packs you choose over HTTPS from GitHub and its hosting services. These providers receive technical request information, such as your IP address and network information. We do not use these requests to build user profiles. See GitHub’s privacy policy. The app has no advertising, analytics or tracking SDKs.
 
-VivaPlay does not use analytics, tracking, or advertising services, and does not collect any data for statistical or commercial purposes.
+Export and sharing
+When exporting or sharing a recording or project, you choose the destination folder, app or recipient. That service may process the data under its own policy. Audio/MIDI functionality can depend on permissions and connected equipment.
 
-If you have any questions regarding this Privacy Policy, you may contact the developer using the contact information provided on the Google Play Store.
+Android backups
+From version 1.1.21, Android automatic backup and automatic app-data transfer are disabled. Use project export to make backups. On earlier versions, Android may include eligible data in backups or migration according to your device and settings. Existing backups can be managed through your Google account; this update does not delete them.
+
+Testers and support
+If you email us, join the testing group or submit Google Play feedback, the information you provide is handled through those services and used to manage testing or answer your request. It is not silently collected by the app. You can request removal from testing contacts by email.
+
+Public policy and providers
+https://github.com/ashsukie-vivaapp/vivaplay-privacy
+https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement
+
+---
+
+VivaPlay Drums — Política de privacidad
+Actualizada el 6 de diciembre de 2026
+Contacto: vivaplay.app@gmail.com
+
+Audio y proyectos
+Las grabaciones, samples, pistas, ajustes MIDI y proyectos se procesan y guardan en el dispositivo. El micrófono o las entradas de audio solo se utilizan cuando inicias una grabación. La app no sube automáticamente grabaciones ni proyectos a nuestros servidores. Puedes borrar archivos y proyectos en la app o eliminar los datos de la aplicación en los ajustes de Android.
+
+Internet y kits
+La biblioteca consulta un catálogo público y descarga los packs que eliges mediante HTTPS desde GitHub y sus servicios de alojamiento. Estos proveedores reciben los datos técnicos necesarios para la petición, como la dirección IP e información de red. No utilizamos estas peticiones para crear perfiles. Consulta la política de privacidad de GitHub. La app no utiliza publicidad, SDK de análisis ni seguimiento.
+
+Exportación y uso compartido
+Al exportar o compartir una grabación o proyecto, eliges la carpeta, aplicación o destinatario. El servicio de destino puede procesar los datos según su propia política. Las funciones de audio/MIDI dependen de los permisos y del equipo conectado.
+
+Copias de seguridad Android
+Desde la versión 1.1.21 están desactivadas las copias automáticas Android y la transferencia automática de datos de la app. Usa la exportación de proyectos para crear copias. En versiones anteriores, Android puede incluir datos elegibles en copias o migraciones según el dispositivo y tus ajustes. Puedes gestionar las copias existentes en tu cuenta Google; esta actualización no las borra.
+
+Testers y soporte
+Si envías un email, te unes al grupo de pruebas o envías comentarios en Google Play, la información que proporcionas se trata a través de esos servicios para gestionar las pruebas o responder a tu solicitud. La app no la recopila silenciosamente. Puedes solicitar por email que se elimine tu contacto de pruebas.
+
+Política pública y proveedores
+https://github.com/ashsukie-vivaapp/vivaplay-privacy
+https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement
+
+---
+
+## Nota sobre outras aplicações VivaPlay
+Este documento atualizado descreve a VivaPlay Drums. Para outras aplicações, consulta as funções, permissões e política indicadas na respetiva ficha Google Play. Contacto: vivaplay.app@gmail.com.
+
