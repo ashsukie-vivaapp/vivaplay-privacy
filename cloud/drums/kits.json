@@ -41,6 +41,27 @@
       "sha256": "122ad802d115bf6f49d4f3c842bf96b5a2641ea36c5cbb733c4e2c9bfa47ece2",
       "enabled": false,
       "sampleCount": 169
+    },
+    {
+      "name": "Electronic CC0",
+      "sizeBytes": 7518131,
+      "sha256": "9b4138a7972afc80ba14246ed63673c8805f3b9f0920895431bbb09cb28bff98",
+      "archiveFormat": "zip",
+      "sampleCount": 116,
+      "unpackedSizeBytes": 12683048.0,
+      "downloadUrl": "https://github.com/ashsukie-vivaapp/vivaplay-packs/releases/download/packs-v1/electronic_cc0-v1.zip",
+      "description": "116 individual electronic drum hits. Original source credits and CC0 licence included.",
+      "license": {
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "name": "CC0-1.0",
+        "attribution": "Michael Fischer / Technopolis; TidalCycles sample distribution."
+      },
+      "id": "electronic_cc0",
+      "enabled": true,
+      "capabilities": [
+        "sample_library"
+      ],
+      "version": 1
     }
   ],
   "articulationPacks": [
@@ -84,4 +105,3 @@
     }
   ]
 }
-
