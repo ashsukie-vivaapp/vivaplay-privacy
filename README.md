@@ -26,6 +26,12 @@ https://github.com/ashsukie-vivaapp/vivaplay-privacy
 https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement
 
 
+Responsável, conservação e direitos
+O responsável pelos dados de suporte e testes é Ivo Silva (AshSukie), contactável em vivaplay.app@gmail.com. Os dados enviados voluntariamente são usados para responder ao pedido e gerir a participação no teste, com base na prestação do serviço solicitado ou no interesse legítimo em prestar apoio. Não são usados para decisões automatizadas ou perfis publicitários.
+Os dados locais permanecem no dispositivo até os eliminares. Desinstalar a app não elimina exportações ou ficheiros em pastas externas escolhidas por ti. Emails e contactos de teste são conservados apenas enquanto necessários à resposta, à gestão do teste ou a obrigações legais e defesa de direitos; podes pedir a remoção quando terminares a participação.
+Nos termos aplicáveis, podes pedir acesso, retificação, apagamento, limitação, oposição e portabilidade dos dados que tratamos, e retirar consentimento quando essa for a base do tratamento. Podes reclamar junto da CNPD ou da autoridade de proteção de dados do teu país: https://www.cnpd.pt/cidadaos/direitos/
+Serviços externos como Google e GitHub podem tratar pedidos fora do teu país, segundo as suas políticas e mecanismos de transferência. A app não exige criar uma conta VivaPlay. Para exercer direitos relativos a serviços externos, contacta também o respetivo fornecedor.
+
 ---
 
 VivaPlay Drums — Privacy Policy
@@ -54,6 +60,12 @@ https://github.com/ashsukie-vivaapp/vivaplay-privacy
 https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement
 
 
+Controller, retention and rights
+Ivo Silva (AshSukie), contactable at vivaplay.app@gmail.com, is responsible for support and tester contact data. Information voluntarily sent is used to answer requests and manage testing, based on the requested service or the legitimate interest in providing support. It is not used for automated decisions or advertising profiles.
+Local data stays on your device until you delete it. Uninstalling does not remove exports or files in external folders you selected. Support emails and tester contacts are kept only as needed to answer requests, manage testing or meet legal obligations and defend rights; you may request removal when your participation ends.
+Where applicable, you may request access, correction, erasure, restriction, objection and portability of data we process, and withdraw consent where consent is the basis. You may complain to the Portuguese CNPD or your local data protection authority: https://www.cnpd.pt/cidadaos/direitos/
+External services such as Google and GitHub may process requests outside your country under their own privacy policies and transfer mechanisms. No VivaPlay account is required. To exercise rights regarding external services, contact the relevant provider as well.
+
 ---
 
 VivaPlay Drums — Política de privacidad
@@ -81,4 +93,10 @@ Política pública y proveedores
 https://github.com/ashsukie-vivaapp/vivaplay-privacy
 https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement
 
+
+Responsable, conservación y derechos
+Ivo Silva (AshSukie), contacto vivaplay.app@gmail.com, es responsable de los datos de asistencia y contactos de testers. La información enviada voluntariamente se utiliza para responder y gestionar las pruebas, basándose en el servicio solicitado o el interés legítimo de prestar asistencia. No se utiliza para decisiones automatizadas ni perfiles publicitarios.
+Los datos locales permanecen en el dispositivo hasta que los elimines. Desinstalar no borra exportaciones ni archivos en carpetas externas elegidas por ti. Los emails y contactos se conservan solo mientras sean necesarios para responder, gestionar pruebas o cumplir obligaciones legales y defender derechos; puedes pedir su eliminación al finalizar tu participación.
+Cuando proceda, puedes solicitar acceso, rectificación, supresión, limitación, oposición y portabilidad de los datos que tratamos y retirar el consentimiento cuando sea la base del tratamiento. Puedes reclamar ante la CNPD portuguesa o la autoridad de tu país: https://www.cnpd.pt/cidadaos/direitos/
+Servicios externos como Google y GitHub pueden tratar peticiones fuera de tu país según sus políticas y mecanismos de transferencia. No se exige crear una cuenta VivaPlay. Para ejercer derechos sobre servicios externos, contacta también con su proveedor.
 
